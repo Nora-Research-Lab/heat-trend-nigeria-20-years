@@ -1,0 +1,294 @@
+{
+  "analysis_id": "7646495b5d144b819c3b0f78d78bdece",
+  "generated_at": "2026-12-06T07:46:25+00:00",
+  "artifact_directory": "/opt/render/project/src/artifacts/7646495b5d144b819c3b0f78d78bdece",
+  "files": [
+    {
+      "filename": "analysis_grid.geojson",
+      "type": "geojson",
+      "description": "Analysis grid with per-cell statistics, as GeoJSON polygons in EPSG:4326.",
+      "size_bytes": 101496,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/analysis_grid.geojson",
+      "metadata": {}
+    },
+    {
+      "filename": "analysis_result.json",
+      "type": "json",
+      "description": "Complete machine-readable analysis result including all statistics and artifact references.",
+      "size_bytes": 45355,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/analysis_result.json",
+      "metadata": {}
+    },
+    {
+      "filename": "analysis_statistics.json",
+      "type": "json",
+      "description": "All deterministic analytical results for this analysis, as computed by the engine.",
+      "size_bytes": 14814,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/analysis_statistics.json",
+      "metadata": {}
+    },
+    {
+      "filename": "anomaly_timeseries.csv",
+      "type": "csv",
+      "description": "Largest positive and negative anomalies against the within-record monthly climatology.",
+      "size_bytes": 463,
+      "data_class": "derived",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/anomaly_timeseries.csv",
+      "metadata": {
+        "units": "K"
+      }
+    },
+    {
+      "filename": "chart_annual_trend.png",
+      "type": "chart",
+      "description": "Annual aggregation of the retrieved observations with inter-annual variability.",
+      "size_bytes": 63266,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/chart_annual_trend.png",
+      "metadata": {}
+    },
+    {
+      "filename": "chart_anomaly.png",
+      "type": "chart",
+      "description": "Anomaly series relative to the within-record monthly climatology.",
+      "size_bytes": 46151,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/chart_anomaly.png",
+      "metadata": {}
+    },
+    {
+      "filename": "chart_distribution.png",
+      "type": "chart",
+      "description": "Distribution of grid-cell mean values across the study area.",
+      "size_bytes": 46583,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/chart_distribution.png",
+      "metadata": {}
+    },
+    {
+      "filename": "chart_monthly_climatology.png",
+      "type": "chart",
+      "description": "Monthly climatology computed from the retrieved observations, with inter-annual variability.",
+      "size_bytes": 47541,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/chart_monthly_climatology.png",
+      "metadata": {}
+    },
+    {
+      "filename": "chart_timeseries.png",
+      "type": "chart",
+      "description": "Time series of temperature_2m for Nigeria with the least-squares trend.",
+      "size_bytes": 157671,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/chart_timeseries.png",
+      "metadata": {
+        "timestamps": 240,
+        "units": "degC"
+      }
+    },
+    {
+      "filename": "derived_pixel_sample.csv",
+      "type": "csv",
+      "description": "Derived pixel table. Every derived value is traced to its source value through the documented transformation in the 'transformation' column.",
+      "size_bytes": 123713,
+      "data_class": "derived",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/derived_pixel_sample.csv",
+      "metadata": {
+        "transformation": "x*1.0"
+      }
+    },
+    {
+      "filename": "final_answer.json",
+      "type": "json",
+      "description": "Final structured analysis result, including the grounded answer and artifact references.",
+      "size_bytes": 54793,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/final_answer.json",
+      "metadata": {}
+    },
+    {
+      "filename": "grid_statistics.csv",
+      "type": "csv",
+      "description": "Per-grid-cell statistics: one row per cell per snapshot (period_start, period_end, overall). Values are area means of valid pixels at the dataset's native resolution.",
+      "size_bytes": 76602,
+      "data_class": "derived",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/grid_statistics.csv",
+      "metadata": {
+        "cell_value": "area mean",
+        "snapshots": [
+          "overall",
+          "period_end",
+          "period_start"
+        ]
+      }
+    },
+    {
+      "filename": "manifest.json",
+      "type": "json",
+      "description": "Complete artifact manifest for this analysis.",
+      "size_bytes": 10916,
+      "data_class": "derived",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/manifest.json",
+      "metadata": {}
+    },
+    {
+      "filename": "map_last_year.png",
+      "type": "map",
+      "description": "Map of temperature_2m (period_end) for Nigeria, built from the analysis grid.",
+      "size_bytes": 63232,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/map_last_year.png",
+      "metadata": {
+        "snapshot": "period_end",
+        "units": "degC",
+        "min": 21.0209,
+        "max": 29.5485
+      }
+    },
+    {
+      "filename": "map_mean.png",
+      "type": "map",
+      "description": "Map of temperature_2m (overall) for Nigeria, built from the analysis grid.",
+      "size_bytes": 63739,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/map_mean.png",
+      "metadata": {
+        "snapshot": "overall",
+        "units": "degC",
+        "min": 20.7488,
+        "max": 29.2843
+      }
+    },
+    {
+      "filename": "map_study_area.png",
+      "type": "map",
+      "description": "Locator map of the study area boundary and analysis grid for Nigeria.",
+      "size_bytes": 60768,
+      "data_class": "derived",
+      "media_type": "image/png",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/map_study_area.png",
+      "metadata": {
+        "region": "Nigeria",
+        "grid_cells": 120
+      }
+    },
+    {
+      "filename": "original_pixel_sample.csv",
+      "type": "csv",
+      "description": "Original source measurements for sampled pixels: 'dn' is the value exactly as delivered by the product, 'value' is the documented scale-factor conversion. This is a bounded sample, not the complete raster.",
+      "size_bytes": 113250,
+      "data_class": "original",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/original_pixel_sample.csv",
+      "metadata": {
+        "sampled": true,
+        "complete": false,
+        "sample_size": 550,
+        "documentation": {
+          "requested": true,
+          "requested_count": 25000,
+          "target_count": 569,
+          "reduced_for_extent": true,
+          "returned": 550,
+          "method": "Earth Engine Image.sample, fixed seed 42, applied to the masked temporal mean",
+          "complete": false,
+          "documentation": "A pixel sample is not the full raster. It is a bounded random sample of valid pixels provided for transparency and integrity checking; the full raster is exported separately."
+        }
+      }
+    },
+    {
+      "filename": "raster_composite.tif",
+      "type": "geotiff",
+      "description": "Georeferenced GeoTIFF of temperature_2m (ERA5-Land Monthly Aggregated - ECMWF Climate Reanalysis - 2 m air temperature) for Nigeria: per-pixel mean over 2006-01-01 to 2025-12-31 at the native 11132 m resolution. This is a derived composite, not a single original acquisition.",
+      "size_bytes": 34410,
+      "data_class": "derived",
+      "media_type": "image/tiff",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/raster_composite.tif",
+      "metadata": {
+        "dataset_id": "ECMWF/ERA5_LAND/MONTHLY_AGGR",
+        "band": "temperature_2m",
+        "units": "K",
+        "scale_factor": 1.0,
+        "offset": 0.0,
+        "native_resolution_m": 11132.0,
+        "crs": "EPSG:4326",
+        "temporal_statistic": "mean",
+        "period": "2006-01-01..2025-12-31",
+        "complete": true,
+        "georeferenced": true,
+        "derivation": "Per-pixel mean of the quality-masked temperature_2m observations between 2006-01-01 and 2025-12-31. Pixel values are already converted to K using scale=1.0 and offset=0.0; the source DNs are not stored in this raster.",
+        "resolution_preserved": true,
+        "clipped_to_study_area": true,
+        "width": 121,
+        "height": 97,
+        "transform": [
+          0.10000045742818513,
+          0.0,
+          2.6000118931328133,
+          0.0,
+          -0.10000045742818513,
+          13.900063582517733
+        ],
+        "bounds": [
+          2.6000118931328133,
+          4.200019211983776,
+          14.700067241943213,
+          13.900063582517733
+        ],
+        "pixel_size_native": [
+          0.10000045742818513,
+          0.10000045742818513
+        ],
+        "dtype": "float32",
+        "nodata": null,
+        "nodata_is_nan": true
+      }
+    },
+    {
+      "filename": "study_area.geojson",
+      "type": "geojson",
+      "description": "Study-area boundary used for Nigeria (declared offline gazetteer bounding box (not an administrative boundary)).",
+      "size_bytes": 897,
+      "data_class": "original",
+      "media_type": "application/json",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/study_area.geojson",
+      "metadata": {}
+    },
+    {
+      "filename": "timeseries.csv",
+      "type": "csv",
+      "description": "Complete area-mean time series at every observation timestamp. The value column is the area mean of valid, quality-filtered pixels at the dataset's native resolution.",
+      "size_bytes": 46143,
+      "data_class": "derived",
+      "media_type": "text/csv",
+      "download_url": "/api/v1/analyses/7646495b5d144b819c3b0f78d78bdece/artifacts/timeseries.csv",
+      "metadata": {
+        "rows": 240,
+        "complete": true
+      }
+    }
+  ],
+  "counts": {
+    "total": 20,
+    "original": 2,
+    "derived": 18
+  }
+}

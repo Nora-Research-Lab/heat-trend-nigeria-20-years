@@ -1,0 +1,591 @@
+{
+  "statistics": {
+    "units": "K",
+    "dataset": "era5_air_temp_monthly",
+    "band": "temperature_2m",
+    "temporal": {
+      "description": "Statistics over the area-mean time series (one value per observation timestamp).",
+      "count": 240.0,
+      "mean": 299.9972,
+      "median": 299.534,
+      "std": 1.7989,
+      "min": 296.7752,
+      "max": 304.6052,
+      "range": 7.83,
+      "p05": 297.6836,
+      "p25": 298.5225,
+      "p75": 301.5003,
+      "p95": 303.0675,
+      "iqr": 2.9778,
+      "skewness": 0.4946,
+      "standard_error": 0.1161,
+      "mean_ci95": [
+        299.7696,
+        300.2248
+      ],
+      "first_timestamp": "2006-01",
+      "last_timestamp": "2025-12",
+      "timestamps": 240,
+      "total_pixels_observed": 2666160
+    },
+    "spatial": {
+      "description": "Statistics over the analysis grid: one mean value per grid cell for the overall period.",
+      "grid_cells_reported": 117,
+      "count": 117.0,
+      "mean": 299.9971,
+      "median": 300.4813,
+      "std": 1.7311,
+      "min": 293.8988,
+      "max": 302.4343,
+      "range": 8.5355,
+      "p05": 296.7022,
+      "p25": 299.1028,
+      "p75": 301.356,
+      "p95": 302.195,
+      "iqr": 2.2532,
+      "skewness": -0.8913,
+      "standard_error": 0.16,
+      "mean_ci95": [
+        299.6834,
+        300.3108
+      ],
+      "cell_size_km": 108.345,
+      "coverage": {
+        "grid_cells_total": 120,
+        "grid_cells_with_valid_data": 117,
+        "fraction_with_valid_data": 0.975,
+        "note": "Grid cells without valid data (cloud, quality flags, outside the product footprint) are excluded from statistics rather than filled."
+      }
+    },
+    "pixel_sample": {
+      "description": "Statistics over the sampled source pixels (not the full raster).",
+      "count": 550.0,
+      "mean": 300.0333,
+      "median": 300.431,
+      "std": 1.9022,
+      "min": 291.3656,
+      "max": 302.726,
+      "range": 11.3604,
+      "p05": 296.3976,
+      "p25": 299.2081,
+      "p75": 301.4198,
+      "p95": 302.2767,
+      "iqr": 2.2117,
+      "skewness": -1.2178,
+      "standard_error": 0.0811,
+      "sample_size": 550
+    }
+  },
+  "trend": {
+    "available": false,
+    "not_requested": true,
+    "reason": "The analysis plan did not request 'trend' for this question."
+  },
+  "change": {
+    "available": false,
+    "not_requested": true,
+    "reason": "The analysis plan did not request 'change_detection' for this question."
+  },
+  "anomaly": {
+    "available": true,
+    "method": "Anomaly = observation - mean of all observations in the same calendar month across the retrieved record. The climatology is computed from this record only, not from an external long-term baseline.",
+    "units": "K",
+    "anomaly_std": 0.5607,
+    "largest_positive": [
+      {
+        "timestamp": "2006-01",
+        "value": 300.419,
+        "monthly_climatology": 298.5964,
+        "anomaly": 1.8226,
+        "standardised_anomaly": 3.251
+      },
+      {
+        "timestamp": "2024-05",
+        "value": 303.8816,
+        "monthly_climatology": 302.1608,
+        "anomaly": 1.7208,
+        "standardised_anomaly": 3.069
+      },
+      {
+        "timestamp": "2024-04",
+        "value": 304.6052,
+        "monthly_climatology": 303.0494,
+        "anomaly": 1.5559,
+        "standardised_anomaly": 2.775
+      },
+      {
+        "timestamp": "2024-03",
+        "value": 304.0566,
+        "monthly_climatology": 302.5825,
+        "anomaly": 1.4741,
+        "standardised_anomaly": 2.629
+      },
+      {
+        "timestamp": "2010-02",
+        "value": 302.1086,
+        "monthly_climatology": 300.6457,
+        "anomaly": 1.4628,
+        "standardised_anomaly": 2.609
+      }
+    ],
+    "largest_negative": [
+      {
+        "timestamp": "2015-12",
+        "value": 296.7752,
+        "monthly_climatology": 298.5126,
+        "anomaly": -1.7374,
+        "standardised_anomaly": -3.099
+      },
+      {
+        "timestamp": "2008-02",
+        "value": 298.9626,
+        "monthly_climatology": 300.6457,
+        "anomaly": -1.6831,
+        "standardised_anomaly": -3.002
+      },
+      {
+        "timestamp": "2008-01",
+        "value": 297.1977,
+        "monthly_climatology": 298.5964,
+        "anomaly": -1.3987,
+        "standardised_anomaly": -2.495
+      },
+      {
+        "timestamp": "2015-01",
+        "value": 297.3797,
+        "monthly_climatology": 298.5964,
+        "anomaly": -1.2167,
+        "standardised_anomaly": -2.17
+      },
+      {
+        "timestamp": "2008-04",
+        "value": 301.9009,
+        "monthly_climatology": 303.0494,
+        "anomaly": -1.1484,
+        "standardised_anomaly": -2.048
+      }
+    ],
+    "series_path": "anomaly_timeseries.csv"
+  },
+  "ranking": {
+    "available": false,
+    "not_requested": true,
+    "reason": "The analysis plan did not request 'zonal_ranking' for this question."
+  },
+  "hotspot": {
+    "available": false,
+    "not_requested": true,
+    "reason": "The analysis plan did not request 'hotspot_ranking' for this question."
+  },
+  "distribution": {
+    "available": true,
+    "units": "K",
+    "histogram": [
+      {
+        "bin_start": 293.8988,
+        "bin_end": 294.6748,
+        "count": 1
+      },
+      {
+        "bin_start": 294.6748,
+        "bin_end": 295.4507,
+        "count": 1
+      },
+      {
+        "bin_start": 295.4507,
+        "bin_end": 296.2267,
+        "count": 0
+      },
+      {
+        "bin_start": 296.2267,
+        "bin_end": 297.0027,
+        "count": 5
+      },
+      {
+        "bin_start": 297.0027,
+        "bin_end": 297.7786,
+        "count": 8
+      },
+      {
+        "bin_start": 297.7786,
+        "bin_end": 298.5546,
+        "count": 9
+      },
+      {
+        "bin_start": 298.5546,
+        "bin_end": 299.3305,
+        "count": 8
+      },
+      {
+        "bin_start": 299.3305,
+        "bin_end": 300.1065,
+        "count": 23
+      },
+      {
+        "bin_start": 300.1065,
+        "bin_end": 300.8824,
+        "count": 17
+      },
+      {
+        "bin_start": 300.8824,
+        "bin_end": 301.6584,
+        "count": 27
+      },
+      {
+        "bin_start": 301.6584,
+        "bin_end": 302.4343,
+        "count": 18
+      }
+    ],
+    "statistics": {
+      "count": 117.0,
+      "mean": 299.9971,
+      "median": 300.4813,
+      "std": 1.7311,
+      "min": 293.8988,
+      "max": 302.4343,
+      "range": 8.5355,
+      "p05": 296.7022,
+      "p25": 299.1028,
+      "p75": 301.356,
+      "p95": 302.195,
+      "iqr": 2.2532,
+      "skewness": -0.8913,
+      "standard_error": 0.16
+    }
+  },
+  "monthly_climatology": [
+    {
+      "month": 1,
+      "month_name": "January",
+      "mean": 298.59640503814234,
+      "median": 298.6742743440336,
+      "std": 0.9019069876026515,
+      "min": 297.1976704047784,
+      "max": 300.4189612193673,
+      "count": 20
+    },
+    {
+      "month": 2,
+      "month_name": "February",
+      "mean": 300.64572160476865,
+      "median": 300.7050878174165,
+      "std": 0.7480283958197413,
+      "min": 298.96262693218443,
+      "max": 302.1085516554874,
+      "count": 20
+    },
+    {
+      "month": 3,
+      "month_name": "March",
+      "mean": 302.58250168060624,
+      "median": 302.5048587101478,
+      "std": 0.5129099233230904,
+      "min": 301.86391617306725,
+      "max": 304.05664193694844,
+      "count": 20
+    },
+    {
+      "month": 4,
+      "month_name": "April",
+      "mean": 303.0493529181366,
+      "median": 303.0217600606373,
+      "std": 0.5814557637546242,
+      "min": 301.90093369570434,
+      "max": 304.6052262546926,
+      "count": 20
+    },
+    {
+      "month": 5,
+      "month_name": "May",
+      "mean": 302.16080888610963,
+      "median": 302.03605106356576,
+      "std": 0.6314095428132197,
+      "min": 301.2820378821277,
+      "max": 303.88163270173914,
+      "count": 20
+    },
+    {
+      "month": 6,
+      "month_name": "June",
+      "mean": 300.4673405148799,
+      "median": 300.3534998844507,
+      "std": 0.49232174522419847,
+      "min": 299.5182287799817,
+      "max": 301.4530076253838,
+      "count": 20
+    },
+    {
+      "month": 7,
+      "month_name": "July",
+      "mean": 298.7088242332391,
+      "median": 298.6890906384077,
+      "std": 0.46214080691880244,
+      "min": 297.7198142325221,
+      "max": 299.8156960691113,
+      "count": 20
+    },
+    {
+      "month": 8,
+      "month_name": "August",
+      "mean": 297.7948264528241,
+      "median": 297.8348279464957,
+      "std": 0.36806761773860147,
+      "min": 297.2045449439523,
+      "max": 298.6496490325952,
+      "count": 20
+    },
+    {
+      "month": 9,
+      "month_name": "September",
+      "mean": 298.4399480093894,
+      "median": 298.4139758437484,
+      "std": 0.362025711365497,
+      "min": 297.9327969716353,
+      "max": 299.2772557402613,
+      "count": 20
+    },
+    {
+      "month": 10,
+      "month_name": "October",
+      "mean": 299.45429017535844,
+      "median": 299.3745586706854,
+      "std": 0.38962228359162915,
+      "min": 298.4984868782422,
+      "max": 300.1858831464169,
+      "count": 20
+    },
+    {
+      "month": 11,
+      "month_name": "November",
+      "mean": 299.55395086970077,
+      "median": 299.5864628317854,
+      "std": 0.4532261233662113,
+      "min": 298.7761547372909,
+      "max": 300.3697387696953,
+      "count": 20
+    },
+    {
+      "month": 12,
+      "month_name": "December",
+      "mean": 298.5126388722157,
+      "median": 298.3977118469884,
+      "std": 0.7083398220244781,
+      "min": 296.7752227926679,
+      "max": 299.8741299703639,
+      "count": 20
+    }
+  ],
+  "annual_aggregation": [
+    {
+      "year": 2006,
+      "mean": 300.11140988236735,
+      "median": 300.0956840458365,
+      "std": 1.7699218775659622,
+      "min": 297.6863422007403,
+      "max": 302.85002835568673,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2007,
+      "mean": 299.77214231772336,
+      "median": 299.4801478046343,
+      "std": 1.9376026559493666,
+      "min": 297.33936555131885,
+      "max": 303.06432826114525,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2008,
+      "mean": 299.4482715948524,
+      "median": 299.1406375923025,
+      "std": 1.6596704308830128,
+      "min": 297.1976704047784,
+      "max": 302.0664005075529,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2009,
+      "mean": 300.11696477560673,
+      "median": 299.4491798789202,
+      "std": 1.4878265024407649,
+      "min": 298.2495175892652,
+      "max": 302.71732706921057,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2010,
+      "mean": 300.2155759306756,
+      "median": 299.59912454941144,
+      "std": 2.091255484375698,
+      "min": 297.9477653711165,
+      "max": 303.92269175395063,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2011,
+      "mean": 299.80883326063974,
+      "median": 299.1401068264808,
+      "std": 1.8954848237748623,
+      "min": 297.7088522552244,
+      "max": 302.9120027191019,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2012,
+      "mean": 299.5628444769174,
+      "median": 299.41591425409575,
+      "std": 1.807341590926347,
+      "min": 297.2231279191434,
+      "max": 302.9487109313014,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2013,
+      "mean": 299.89429472073164,
+      "median": 299.49864101088474,
+      "std": 1.7585949507250644,
+      "min": 297.2045449439523,
+      "max": 302.89069173399076,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2014,
+      "mean": 299.79564853089886,
+      "median": 299.2969952584309,
+      "std": 1.6258342912400583,
+      "min": 297.47932694426305,
+      "max": 302.6585182677583,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2015,
+      "mean": 299.8745782649781,
+      "median": 299.50810979584264,
+      "std": 2.0402010511927817,
+      "min": 296.7752227926679,
+      "max": 302.83836143838937,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2016,
+      "mean": 300.0998614153064,
+      "median": 299.92352021922903,
+      "std": 1.856661427288188,
+      "min": 297.8207931918945,
+      "max": 303.2159710791023,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2017,
+      "mean": 300.1230745318471,
+      "median": 299.66434867659166,
+      "std": 1.605452923068193,
+      "min": 298.09437720584043,
+      "max": 303.1819079038323,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2018,
+      "mean": 299.9218440042657,
+      "median": 299.7638583634066,
+      "std": 1.8399040935393975,
+      "min": 297.630958209702,
+      "max": 302.80322332595375,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2019,
+      "mean": 299.9783140667498,
+      "median": 299.56227543421966,
+      "std": 1.8783967434429207,
+      "min": 297.7231879284411,
+      "max": 303.50459827232265,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2020,
+      "mean": 300.09731586535366,
+      "median": 299.55928726645254,
+      "std": 1.9640260921536408,
+      "min": 297.92412247739327,
+      "max": 303.54344748888303,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2021,
+      "mean": 300.28132827523467,
+      "median": 299.97692579273075,
+      "std": 1.6549927591080709,
+      "min": 298.0446746097619,
+      "max": 303.16485945180716,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2022,
+      "mean": 299.7029627032265,
+      "median": 299.1446764553242,
+      "std": 1.9654241335700513,
+      "min": 297.52228785298485,
+      "max": 302.9953293483571,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2023,
+      "mean": 300.36796297962974,
+      "median": 300.1743768308334,
+      "std": 1.5796243641863097,
+      "min": 298.58508735215884,
+      "max": 303.0481907729175,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2024,
+      "mean": 300.44973985075103,
+      "median": 299.0518630352158,
+      "std": 2.4779695815785474,
+      "min": 298.09127126694614,
+      "max": 304.6052262546926,
+      "count": 12,
+      "months_observed": 12
+    },
+    {
+      "year": 2025,
+      "mean": 300.3213813111956,
+      "median": 299.8537256972751,
+      "std": 1.9476006630814506,
+      "min": 297.60685003846623,
+      "max": 303.3153620542961,
+      "count": 12,
+      "months_observed": 12
+    }
+  ],
+  "monthly_precipitation_totals": [],
+  "class_composition": {
+    "available": false,
+    "reason": "era5_air_temp_monthly is a continuous variable, so class composition does not apply."
+  },
+  "class_change": {
+    "available": false,
+    "reason": "era5_air_temp_monthly is a continuous variable, so class change does not apply."
+  },
+  "regional_comparison": null
+}
